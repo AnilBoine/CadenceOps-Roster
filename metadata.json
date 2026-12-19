@@ -1,0 +1,6 @@
+{
+  "name": "CadenceOps Roster",
+  "description": "Smart Roster Management System for D2C operations teams across pods, brands, and processes with automated scheduling, conflict detection, and SQLite persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
